@@ -27,6 +27,33 @@
     "web/sons.html",
     "winjump_decode.cp312-win_amd64.pyd"
    ]
+  },
+  {
+   "version": 145,
+   "n": 5,
+   "canal": "test",
+   "fichier": "145-n5.zip",
+   "taille": 4222563,
+   "sha256": "ac423a73d81fbe2eb569749ee077898e4599fd5c4ec8109e55143bfcce122042",
+   "date": "2026-12-13 09:45",
+   "notes": [
+    "Écrans, speaker, live : le cavalier précédent est le dernier qui a vraiment couru, même quand l'ordre change au dernier moment (numéros sautés puis rappelés) ; un non-partant n'est jamais le précédent",
+    "Contient aussi les correctifs n°1 à n°4 (éliminé affiché tout de suite, prénom sur le live au choix, journal des cellules, afficheur LED sur liaison lente)"
+   ],
+   "base": "90afaaf",
+   "cible": "7e17dd3",
+   "fichiers": [
+    "afficheurs.cp312-win_amd64.pyd",
+    "boite_noire.cp312-win_amd64.pyd",
+    "competition/chrono_serie.cp312-win_amd64.pyd",
+    "competition/jury.cp312-win_amd64.pyd",
+    "espace_cavaliers.cp312-win_amd64.pyd",
+    "serveur_ecrans.cp312-win_amd64.pyd",
+    "web/admin.html",
+    "web/jury.html",
+    "web/technicien.html",
+    "web/tv-distant.html"
+   ]
   }
  ]
 }
