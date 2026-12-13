@@ -30,18 +30,18 @@
   },
   {
    "version": 145,
-   "n": 8,
+   "n": 9,
    "canal": "test",
-   "fichier": "145-n8.zip",
-   "taille": 4499338,
-   "sha256": "2df962c7b60bc79c22382ba215ad93564aa7b6eb39618db2dad8086fa04d54e0",
-   "date": "2026-12-13 12:06",
+   "fichier": "145-n9.zip",
+   "taille": 4507837,
+   "sha256": "69ab28b5700c0fab6f39c356b780cbfae4affd7b8e88d9894bd2d859e8fe0488",
+   "date": "2026-12-13 21:48",
    "notes": [
-    "Accueil, Administration et jury : plus d'écran bleu à rayures vide quand Windows a les animations coupées (poste verrouillé : le logo et le champ du code s'affichent de nouveau)",
-    "Contient aussi les correctifs n°1 à n°7 (éliminé affiché tout de suite, prénom sur le live au choix, journal des cellules, afficheur LED sur liaison lente, bon cavalier précédent, temps de chaque phase, port du boîtier occupé et canaux Microgate)"
+    "Chronométreur : cavalier ou cheval changé mis en avant (ordre de départ, engagés, couple à la porte) ; premier quart du classement en couleur ; chrono arrêté tout de suite sur Éliminé ou Abandon (Couru le fait repartir si c'était une erreur) ; en armement manuel, la cloche arme la cellule de départ",
+    "Contient aussi les correctifs n°1 à n°8 (dont accueil sans écran bleu, éliminé affiché tout de suite, prénom sur le live au choix, journal des cellules, afficheur LED, bon cavalier précédent, temps de chaque phase, port du boîtier occupé)"
    ],
    "base": "90afaaf",
-   "cible": "d3f6324",
+   "cible": "ef0aaf5",
    "fichiers": [
     "afficheurs.cp312-win_amd64.pyd",
     "boite_noire.cp312-win_amd64.pyd",
