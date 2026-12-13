@@ -30,18 +30,19 @@
   },
   {
    "version": 145,
-   "n": 5,
+   "n": 7,
    "canal": "test",
-   "fichier": "145-n5.zip",
-   "taille": 4222563,
-   "sha256": "ac423a73d81fbe2eb569749ee077898e4599fd5c4ec8109e55143bfcce122042",
-   "date": "2026-12-13 09:45",
+   "fichier": "145-n7.zip",
+   "taille": 4491301,
+   "sha256": "1245c281933b34c96cccd8316504e26a92cab87bd36a0eb67f36f67e45cae5b6",
+   "date": "2026-12-13 11:51",
    "notes": [
-    "Écrans, speaker, live : le cavalier précédent est le dernier qui a vraiment couru, même quand l'ordre change au dernier moment (numéros sautés puis rappelés) ; un non-partant n'est jamais le précédent",
-    "Contient aussi les correctifs n°1 à n°4 (éliminé affiché tout de suite, prénom sur le live au choix, journal des cellules, afficheur LED sur liaison lente)"
+    "Pistes et cellules : un port du boîtier occupé (COM3…) se reprend tout seul et le message dit qui le tient (autre piste, recherche, afficheur LED, ancien HM TIMINGS encore ouvert) ; un vieil onglet caché ne garde plus le chrono",
+    "Microgate : les canaux sont gardés quand la cloche est sur l'un d'eux (C1) ; l'enregistrement n'est plus refusé",
+    "Contient aussi les correctifs n°1 à n°6 (éliminé affiché tout de suite, prénom sur le live au choix, journal des cellules, afficheur LED sur liaison lente, bon cavalier précédent, temps de chaque phase)"
    ],
    "base": "90afaaf",
-   "cible": "7e17dd3",
+   "cible": "1e0a41e",
    "fichiers": [
     "afficheurs.cp312-win_amd64.pyd",
     "boite_noire.cp312-win_amd64.pyd",
@@ -50,9 +51,15 @@
     "espace_cavaliers.cp312-win_amd64.pyd",
     "serveur_ecrans.cp312-win_amd64.pyd",
     "web/admin.html",
+    "web/cavaliers.html",
+    "web/ecran.css",
+    "web/ecran.js",
+    "web/impression.html",
     "web/jury.html",
+    "web/sons.html",
     "web/technicien.html",
-    "web/tv-distant.html"
+    "web/tv-distant.html",
+    "winjump_decode.cp312-win_amd64.pyd"
    ]
   }
  ]
