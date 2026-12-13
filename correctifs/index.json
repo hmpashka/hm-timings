@@ -30,19 +30,18 @@
   },
   {
    "version": 145,
-   "n": 7,
+   "n": 8,
    "canal": "test",
-   "fichier": "145-n7.zip",
-   "taille": 4491301,
-   "sha256": "1245c281933b34c96cccd8316504e26a92cab87bd36a0eb67f36f67e45cae5b6",
-   "date": "2026-12-13 11:51",
+   "fichier": "145-n8.zip",
+   "taille": 4499338,
+   "sha256": "2df962c7b60bc79c22382ba215ad93564aa7b6eb39618db2dad8086fa04d54e0",
+   "date": "2026-12-13 12:06",
    "notes": [
-    "Pistes et cellules : un port du boîtier occupé (COM3…) se reprend tout seul et le message dit qui le tient (autre piste, recherche, afficheur LED, ancien HM TIMINGS encore ouvert) ; un vieil onglet caché ne garde plus le chrono",
-    "Microgate : les canaux sont gardés quand la cloche est sur l'un d'eux (C1) ; l'enregistrement n'est plus refusé",
-    "Contient aussi les correctifs n°1 à n°6 (éliminé affiché tout de suite, prénom sur le live au choix, journal des cellules, afficheur LED sur liaison lente, bon cavalier précédent, temps de chaque phase)"
+    "Accueil, Administration et jury : plus d'écran bleu à rayures vide quand Windows a les animations coupées (poste verrouillé : le logo et le champ du code s'affichent de nouveau)",
+    "Contient aussi les correctifs n°1 à n°7 (éliminé affiché tout de suite, prénom sur le live au choix, journal des cellules, afficheur LED sur liaison lente, bon cavalier précédent, temps de chaque phase, port du boîtier occupé et canaux Microgate)"
    ],
    "base": "90afaaf",
-   "cible": "1e0a41e",
+   "cible": "d3f6324",
    "fichiers": [
     "afficheurs.cp312-win_amd64.pyd",
     "boite_noire.cp312-win_amd64.pyd",
@@ -56,9 +55,11 @@
     "web/ecran.js",
     "web/impression.html",
     "web/jury.html",
+    "web/logo/ouverture.js",
     "web/sons.html",
     "web/technicien.html",
     "web/tv-distant.html",
+    "web/verrou.js",
     "winjump_decode.cp312-win_amd64.pyd"
    ]
   }
