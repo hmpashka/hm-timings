@@ -30,18 +30,18 @@
   },
   {
    "version": 145,
-   "n": 9,
+   "n": 10,
    "canal": "test",
-   "fichier": "145-n9.zip",
-   "taille": 4507837,
-   "sha256": "69ab28b5700c0fab6f39c356b780cbfae4affd7b8e88d9894bd2d859e8fe0488",
-   "date": "2026-12-13 21:48",
+   "fichier": "145-n10.zip",
+   "taille": 4525947,
+   "sha256": "3094d089c1309b7b05a17e82f3c67d6fab61dc5b4a62aa96d2c10e0667302657",
+   "date": "2026-12-13 23:06",
    "notes": [
-    "Chronométreur : cavalier ou cheval changé mis en avant (ordre de départ, engagés, couple à la porte) ; premier quart du classement en couleur ; chrono arrêté tout de suite sur Éliminé ou Abandon (Couru le fait repartir si c'était une erreur) ; en armement manuel, la cloche arme la cellule de départ",
-    "Contient aussi les correctifs n°1 à n°8 (dont accueil sans écran bleu, éliminé affiché tout de suite, prénom sur le live au choix, journal des cellules, afficheur LED, bon cavalier précédent, temps de chaque phase, port du boîtier occupé)"
+    "Chronométreur : F = barre, D = destruction (désobéissance + 6 s, chrono en pause), Ctrl+F / Ctrl+D les retirent ; F11 met le décompte de la cloche en pause (poste et écrans) ; ordre de départ = ordre des dossards (ou inverse) par défaut, verrouillé dès le premier partant ; tirage au sort des sans-faute pour la remise des prix (onglet Classement) ; écrans : classement 6 s après chaque passage (case par écran)",
+    "Contient aussi les correctifs n°1 à n°9 (dont cavalier/cheval changé mis en avant, premier quart, chrono arrêté à l'élimination, cloche qui arme)"
    ],
    "base": "90afaaf",
-   "cible": "ef0aaf5",
+   "cible": "655001b",
    "fichiers": [
     "afficheurs.cp312-win_amd64.pyd",
     "boite_noire.cp312-win_amd64.pyd",
